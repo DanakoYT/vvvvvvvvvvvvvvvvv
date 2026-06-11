@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Main dynamic speed arc gauge -->
+    <path
+        android:pathData="M 31,73 A 32,32 0 1 1 82,34"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="25"
+                android:startY="75"
+                android:endX="85"
+                android:endY="30">
+                <item android:offset="0.0" android:color="#FF00FF66" /> <!-- Neon Green -->
+                <item android:offset="0.5" android:color="#FF00E5FF" /> <!-- Cyan -->
+                <item android:offset="1.0" android:color="#FF0088FF" /> <!-- Royal Blue -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dash Segment Ticks (representing active high-telemetry speed increments) -->
+    <path
+        android:pathData="M 84,39 A 32,32 0 0 1 85.8,47.2"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="butt">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="84"
+                android:startY="39"
+                android:endX="86"
+                android:endY="47.2">
+                <item android:offset="0.0" android:color="#FF0088FF" />
+                <item android:offset="1.0" android:color="#FF0044FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M 85.5,55.5 A 32,32 0 0 1 83,63.5"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="butt">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="85.5"
+                android:startY="55.5"
+                android:endX="83"
+                android:endY="63.5">
+                <item android:offset="0.0" android:color="#FF0044FF" />
+                <item android:offset="1.0" android:color="#FF1100AA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Speed Lightning Bolt symbol -->
+    <path
+        android:pathData="M 64,36 L 43,54 L 54,54 L 40,78 L 74,49 L 58,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="36"
+                android:endX="74"
+                android:endY="78">
+                <item android:offset="0.0" android:color="#FF00FF66" /> <!-- Electric Green -->
+                <item android:offset="1.0" android:color="#FF00E5FF" /> <!-- Electric Cyan -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sleek gauge active indicator needle pointer -->
+    <path
+        android:pathData="M 52,52 L 77,33 L 74,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="52"
+                android:startY="52"
+                android:endX="77"
+                android:endY="33">
+                <item android:offset="0.0" android:color="#2200E5FF" />
+                <item android:offset="1.0" android:color="#FF00E5FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

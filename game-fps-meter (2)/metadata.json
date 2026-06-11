@@ -1,0 +1,6 @@
+{
+  "name": "Game FPS Meter",
+  "description": "A lightweight, low-RAM FPS and performance monitor overlay for live gaming with zero lag and real-time battery temperature/RAM analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
